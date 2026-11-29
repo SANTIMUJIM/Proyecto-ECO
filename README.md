@@ -1,4 +1,4 @@
-# ECO · Eco Energy Controller Optimizer
+# ECO · Energy Controller Optimizer
 
 Prototipo de monitoreo de consumo energético. Institución Universitaria de Envigado · Ingeniería Electrónica.
 
