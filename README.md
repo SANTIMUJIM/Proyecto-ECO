@@ -17,7 +17,8 @@ Vista de demostración: no permite responder ni enviar. [Ver el código](index.h
 - [Fase V: Mantenimiento y mejora continua](FaseV_MantenimientoyMejoraContinua.pdf)
 
 ## Poster del proyecto
-![Poster](Poster_Eco.pdf)
+![PosterA](PosterA.jpg)
+![PosterB](PosterB.jpg)
 
 ## Diseño electrónico
 
