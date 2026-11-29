@@ -13,6 +13,11 @@ Vista de demostración: no permite responder ni enviar. [Ver el código](index.h
 - [Fase I: Planificación técnica](FaseI_PlanificacionTecnica.pdf)
 - [Fase II: Prototipo y pruebas](FaseII_PrototipoyPruebas.pdf)
 - [Fase III: Piloto en entorno real](FaseIII_PilotoEntornoReal.pdf)
+- [Fase IV: Implementación final](Poster_ECO.pdf)
+- [Fase V: Mantenimiento y mejora continua](FaseV_MantenimientoyMejoraContinua.pdf)
+
+## Poster del proyecto
+![Poster](Poster_Eco.pdf)
 
 ## Diseño electrónico
 
